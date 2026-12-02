@@ -1,0 +1,152 @@
+:root {
+    --background: #161919;
+    --teal: #295a71;
+    --sage: #9abbba;
+    --silver: #D7D9D2;
+    --white: #E6E8E2;
+    --gray: #536C76;
+  }
+  
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--sage);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+  }
+  
+  h1,
+  h2 {
+    margin: 0;
+    color: var(--teal);
+    font-family: Impact, "Arial Narrow Bold", sans-serif;
+    line-height: 1;
+  }
+  
+  p {
+    overflow-wrap: break-word;
+  }
+  
+ 
+  
+  .divider {
+    height: 45px;
+    background: linear-gradient(
+      to bottom,
+      var(--teal) 0 15px,
+      var(--sage) 15px 28px,
+      var(--silver) 31px 40px,
+      var(--background) 45px
+    );
+  }
+  
+  .section {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 45px;
+  }
+  
+  .reflection {
+    padding-top: 25px;
+    padding-bottom: 55px;
+  }
+  
+  .reflection-heading {
+    padding: 20px 0 30px;
+    border-bottom: 1px solid var(--sage);
+    line-height: .9;
+  }
+  
+  .reflection-heading h1 {
+    font-size: 78px;
+    line-height: 0.92;
+    text-shadow: 5px 8px var(--sage);
+    text-align: center;
+  }
+  
+  .heading-note {
+    max-width: 400px;
+    color: var(--sage);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin: 25px 0 0;
+  }
+  
+  .reflection-intro {
+    display: grid;
+    grid-template-columns: 35% minmax(0, 1fr);
+    gap: 35px;
+    align-items: center;
+    padding: 38px 0 42px;
+    border-bottom: 1px solid var(--sage);
+  }
+  
+  .reflection-intro h2 {
+    font-size: 46px;
+  }
+  
+  .reflection-intro p {
+    color: var(--sage);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin: 0;
+    max-width: 600px;
+  }
+  
+  .reflection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 35px;
+  }
+  
+  .reflection-card {
+    padding: 25px 0 30px;
+    border-bottom: 1px solid var(--sage);
+  }
+  
+  .card-number {
+    display: block;
+    color: var(--gray);
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+  }
+  
+  .reflection-card h2 {
+    font-size: 38px;
+    margin-bottom: 18px;
+  }
+  
+  .reflection-card p {
+    color: var(--sage);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin: 0 0 12px;
+  }
+  
+  .reflection-card p:last-child {
+    margin-bottom: 0;
+  }
+  
+  .reflection-ending {
+    padding: 38px 0 10px;
+    max-width: 760px;
+  }
+  
+  .reflection-ending h2 {
+    font-size: 52px;
+    margin-bottom: 22px;
+  }
+  
+  .reflection-ending p {
+    color: var(--sage);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin: 0 0 14px;
+  }
